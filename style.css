@@ -1,0 +1,226 @@
+:root {
+    --background: #000430;
+    --secondaryBackground: #171c48;
+    --text: #fff;
+    --sky: #828dff;
+    --teal: #24feee;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.container {
+    margin-top: 120px;
+    margin: 80px auto 0 auto;
+    max-width: 600px;
+    width: 95%;
+}
+
+.stats-container {
+    padding: 10px;
+    border: 2px solid var(--sky);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+}
+
+.details {
+    width: 100%;
+}
+
+#progressBar {
+    background: var(--secondaryBackground);
+    width: 100%;
+    height: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+#progress {
+    width: 0%;
+    height: 10px;
+    background-color: var(--teal);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+#numbers {
+    width: 100px;
+    height: 100px;
+    background-color: var(--sky);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+form {
+    margin-top: 60px;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+}
+ 
+form input {
+    padding: 16px;
+    background-color: var(--secondaryBackground);
+    border: 1px solid var(--sky);
+    flex: 1;
+    border-radius: 10px;
+    outline: none;
+    color: var(--text);
+}
+
+form button {
+    padding: 16px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--sky);
+    color: var(--text);
+    font-size: 16px;
+    font-weight: bold;
+    outline: none;
+}
+
+ul {
+    width: 100%;
+    max-width: 600px;
+}
+
+ul li {
+    list-style: none;
+    cursor: pointer; 
+    padding: 6px 12px;
+    margin: 20px 0;
+    margin-block-end: 12px;
+    background-color: var(--secondaryBackground);
+    border: 1px solid var(--sky);
+    border-radius: 10px;
+    outline: none;
+    color: var(--text);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    transform: background-color 0.5s ease;
+}
+
+ul li:hover {
+    background-color: var(--sky);
+}
+
+ul li p {
+    font-size: 18px; 
+    flex: 1;   
+}
+
+.delete-btn, .edit-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+.delete-btn {
+  color: red;
+}
+
+.edit-btn {
+  color: green;
+}
+
+.task-check {
+  accent-color: var(--teal);
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* For laptops & larger screens */
+@media (min-width: 1025px) {
+  .container {
+    max-width: 700px; 
+    width: 85%;
+  }
+
+  ul {
+    max-width: 650px;
+  }
+}
+
+/* For tablets (landscape & portrait) */
+@media (max-width: 1024px) and (min-width: 601px) {
+  .container {
+    max-width: 60%; 
+    margin: 80px auto 0 auto;
+  }
+
+  ul {
+    max-width: 100%; 
+  }
+
+  .stats-container {
+    gap: 30px;
+  }
+
+  #numbers {
+    width: 85px;
+    height: 85px;
+    font-size: 18px;
+  }
+}
+
+/* For mobile devices */
+@media (max-width: 600px) {
+  .container {
+    width: 80%;  /* keep small margin on both sides */
+    max-width: 80%;
+    margin-top: 60px;
+  }
+
+  .stats-container {
+    flex-direction: column; /* stack elements vertically */
+    gap: 15px;
+  }
+
+  form input {
+    padding: 13px;
+    font-size: 15px;
+  }
+
+  ul {
+    max-width: 100%;
+  }
+
+  ul li {
+    padding: 6px 10px;
+  }
+
+  ul li p {
+    font-size: 16px;
+  }
+
+  #numbers {
+    width: 75px;
+    height: 75px;
+    font-size: 16px;
+  }
+}
+
